@@ -1,6 +1,6 @@
 # Entune System
 
-Working Toyota Entune-style software on Android, by Future Electronic Devices. The whole 2016 Entune head-unit experience in an app — no flashing, install it like a normal app.
+Working Toyota Entune-style software on Android, by Ehren. The whole 2016 Entune head-unit experience in an app — no flashing, install it like a normal app.
 
 ## What's in it
 
@@ -17,4 +17,4 @@ Download the APK from the [Releases page](https://github.com/ehrenlewis45-ai/Ent
 
 Unofficial fan project, not affiliated with Toyota.
 
-— Future Electronic Devices
+— Ehren
