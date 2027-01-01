@@ -7,6 +7,7 @@ Working Toyota Entune-style software on Android, by Future Electronic Devices. T
 - Real Entune menus, boot screen, icons, and fonts
 - FM radio with live stations, XM, Bluetooth audio, and USB music
 - Gracenote album covers and artist photos — the app downloads what it needs for covers inside the app, it's a quick download depending on your internet
+- First-launch setup tutorial that shows you how to get around and how everything works
 - Spotify and other music apps show up through Bluetooth audio
 - Maps, phone, messages, sound settings with bass/treble, and more
 
